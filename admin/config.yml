@@ -23,7 +23,7 @@ collections:
             fields:
               - { label: "Product name", name: "name", widget: "string" }
               - { label: "Description", name: "description", widget: "text", required: false }
-              - { label: "Price (GH₵)", name: "price", widget: "string" }
+              - { label: "Price (Ghana cedis)", name: "price", widget: "string", hint: "Enter a numeric price, for example 125.00. The storefront charges in GHS." }
               - label: "Category"
                 name: "category"
                 widget: "string"
