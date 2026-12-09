@@ -17,5 +17,5 @@ const CONFIG = {
   promoCodes: [{ code: "BRIEE10", discount: 0.10 }],
   // WARNING: a password stored in browser JavaScript is visible to visitors.
   // This is only a casual local admin lock, NOT secure authentication.
-  adminPassword: "Francis"
+  adminPassword: "francis"
 };
