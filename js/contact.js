@@ -1,0 +1,2 @@
+// Contact form builds a WhatsApp message; no form data is sent to a server.
+(() => {document.addEventListener('DOMContentLoaded',()=>{const form=document.querySelector('#contact-form');if(!form||!window.Store)return;form.addEventListener('submit',e=>{e.preventDefault();const S=window.Store;const d=Object.fromEntries(new FormData(form).entries());const text=`Hi! I'm ${d.name}. My phone number is ${d.phone}. ${d.message}`;window.open(S.waLink(text),'_blank','noopener');});});})();
