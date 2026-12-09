@@ -14,8 +14,5 @@ const CONFIG = {
   // Keep the original cover-up flyer as the storefront cover image.
   heroImage: "/WhatsApp%20Image%202026-11-29%20at%2018.24.00.jpeg",
   shippingFee: 15,
-  promoCodes: [{ code: "BRIEE10", discount: 0.10 }],
-  // WARNING: a password stored in browser JavaScript is visible to visitors.
-  // This is only a casual local admin lock, NOT secure authentication.
-  adminPassword: "francis"
+  promoCodes: [{ code: "BRIEE10", discount: 0.10 }]
 };
